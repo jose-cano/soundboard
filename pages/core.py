@@ -8,8 +8,8 @@ inject_core_css()
 
 phrases = {
     "Hello": "Hello!",
-    "More": "More please.",
-    "Help": "I need help.",
+    "More": "More",
+    "Help": "Help.",
     "Yes": "Yes!",
     "No": "No!",
     "Stop": "Stop!",
